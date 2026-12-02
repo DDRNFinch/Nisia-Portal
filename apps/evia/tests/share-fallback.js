@@ -25,7 +25,7 @@ const TYPES={".html":"text/html",".js":"text/javascript",".css":"text/css",".jso
   await page.click("#eport-pdf-only");const d=await dl;await page.waitForTimeout(400);
   ok("When the phone refuses to share, the PDF is saved instead",d&&/\.pdf$/.test(d.suggestedFilename()),d&&d.suggestedFilename());
   ok("The learner is told it's in their Downloads",await page.evaluate(()=>/saved to your Downloads/.test(document.body.innerText)));
-  ok("The reason is in the problem log",await page.evaluate(()=>window.eviaErrors.list().some(e=>/Share failed: NotAllowedError/.test(e.message||e.m||JSON.stringify(e)))));
+  ok("The reason is in the problem log",await page.evaluate(()=>window.eviaErrors.list().some(e=>/Share failed: NotAllowedError .* · .* on Android/.test(e.message||e.m||JSON.stringify(e)))));
   const dl2=page.waitForEvent("download",{timeout:5000}).catch(()=>null);
   await page.click("#eport-pdf-save");const d2=await dl2;
   ok("Or save it to this phone saves the PDF",d2&&/\.pdf$/.test(d2.suggestedFilename()));
