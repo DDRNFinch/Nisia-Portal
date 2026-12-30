@@ -36,7 +36,7 @@
     ["eviaCoachFlows.evidence","chat.evidence"],["eviaCoachFlows.quickReview","chat.quick-review"],["eviaCoachFlows.prepare","chat.review-prep"],
     ["eviaCoachFlows.targets","chat.targets"],["eviaCoachFlows.epa","chat.epa"],["eviaBrain.answer","chat.question"],
     /* Learning */
-    ["eviaTeach.open",s=>"teach.open."+s],["eviaTeach.play","teach.lesson"],["eviaTeach.confidence","teach.confidence"],
+    ["eviaTeach.open",s=>"teach.open."+s],["eviaTeach.play","teach.lesson"],["eviaTeach.confidence","teach.confidence"],["eviaWatch.open","watch.open"],
     ["eviaOpenEpa","epa.open"],["eviaExam.open","epa.exam"],["eviaDiscussion.open","epa.discussion"],["eviaPractice.startTest",t=>"test."+t],
     ["eviaPractice.openSkills","skills.open"],["eviaPractice.openConfidence","confidence.open"],
     /* Hours, reviews, targets */

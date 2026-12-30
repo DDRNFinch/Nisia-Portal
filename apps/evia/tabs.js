@@ -55,7 +55,8 @@
     const tile=([id,title,c])=>{const pct=c.total?Math.round(c.done/c.total*100):0;
       return '<button type="button" class="tt-card tg-tile tg-'+id+'" data-go="'+id+'">'+doodleFor(id)+'<span class="tg-tile-top"><span class="tg-tile-ic" aria-hidden="true">'+ICON[id]+'</span><span class="tg-ring" style="--p:'+pct+'" aria-hidden="true"><b>'+pct+'%</b></span></span><strong>'+esc(title)+'</strong><small>'+c.done+' of '+c.total+' lessons</small></button>'};
     const practice=skillsTile()+epaTile();
-    scr().innerHTML=head("Learn")+player+'<h2 class="ui-section-label">Subjects</h2><div class="tg-grid">'+subjects.map(tile).join("")+'</div>'+(practice?'<h2 class="ui-section-label">Practice</h2><div class="tg-duo">'+practice+'</div>':"")+games();
+    scr().innerHTML=head("Learn")+player+(window.eviaWatch?window.eviaWatch.card():"")+'<h2 class="ui-section-label">Subjects</h2><div class="tg-grid">'+subjects.map(tile).join("")+'</div>'+(practice?'<h2 class="ui-section-label">Practice</h2><div class="tg-duo">'+practice+'</div>':"")+games();
+    if(window.eviaWatch)window.eviaWatch.mount();
     const shop=document.getElementById("tg-shop");if(shop)shop.onclick=()=>nav("rewards");
     const et=document.getElementById("tg-epa");if(et)et.onclick=()=>window.eviaOpenEpa&&window.eviaOpenEpa();
     const sk=document.getElementById("tg-skills");if(sk)sk.onclick=()=>window.eviaPractice&&window.eviaPractice.openSkills();

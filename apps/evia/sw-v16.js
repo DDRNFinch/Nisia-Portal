@@ -1,4 +1,4 @@
-const VERSION = "2026-12-02-evia7-v315";
+const VERSION = "2026-12-30-evia7-v316";
 const CACHE_NAME = "evia7-offline-" + VERSION;
 
 const APP_SHELL = [
@@ -6,7 +6,7 @@ const APP_SHELL = [
   "./index.html",
   "./styles.css",
   "./polish.css",
-  "./ui.css","./legendary.css","./battle.css","./desktop.css",
+  "./ui.css","./legendary.css","./battle.css","./desktop.css","./learn-feed.css","./learn-feed.js",
   "./premium.css",
   "./accessibility.css",
   "./accessibility.js",
